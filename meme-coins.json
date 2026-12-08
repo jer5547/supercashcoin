@@ -1,187 +1,207 @@
 {
-  "updated_at": "2026-12-08T04:12:32.875Z",
+  "updated_at": "2026-12-08T16:29:40.257Z",
   "source": "coingecko.com/api/v3/coins/markets?category=meme-token",
   "note": "Top 50 meme-category tokens by market cap from CoinGecko.",
   "coins": [
-    {
-      "id": "pepe",
-      "name": "Pepe",
-      "symbol": "PEPE",
-      "image": "https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776",
-      "price": 0.00000359,
-      "volume_24h": 510808498,
-      "market_cap": 1510535732,
-      "price_change_24h_pct": 2.60873
-    },
     {
       "id": "dogecoin",
       "name": "Dogecoin",
       "symbol": "DOGE",
       "image": "https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png?1696501409",
-      "price": 0.04827916,
-      "volume_24h": 475305503,
-      "market_cap": 7583006400,
-      "price_change_24h_pct": -2.06116
+      "price": 0.04800485,
+      "volume_24h": 377597566,
+      "market_cap": 7539921930,
+      "price_change_24h_pct": -2.04539
+    },
+    {
+      "id": "pepe",
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "image": "https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776",
+      "price": 0.00000369,
+      "volume_24h": 280286274,
+      "market_cap": 1551929674,
+      "price_change_24h_pct": 1.75529
     },
     {
       "id": "official-trump",
       "name": "Official Trump",
       "symbol": "TRUMP",
       "image": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
-      "price": 0.755051,
-      "volume_24h": 72908088,
-      "market_cap": 229435919,
-      "price_change_24h_pct": 3.76452
-    },
-    {
-      "id": "shiba-inu",
-      "name": "Shiba Inu",
-      "symbol": "SHIB",
-      "image": "https://coin-images.coingecko.com/coins/images/11939/large/shiba.png?1696511800",
-      "price": 0.00000328,
-      "volume_24h": 57098362,
-      "market_cap": 1935011958,
-      "price_change_24h_pct": 1.34439
+      "price": 0.747764,
+      "volume_24h": 65865760,
+      "market_cap": 227221644,
+      "price_change_24h_pct": 0.2671
     },
     {
       "id": "pudgy-penguins",
       "name": "Pudgy Penguins",
       "symbol": "PENGU",
       "image": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
-      "price": 0.0033841,
-      "volume_24h": 44833328,
-      "market_cap": 212726089,
-      "price_change_24h_pct": -3.20204
+      "price": 0.00332331,
+      "volume_24h": 43656387,
+      "market_cap": 208904843,
+      "price_change_24h_pct": -3.14229
+    },
+    {
+      "id": "shiba-inu",
+      "name": "Shiba Inu",
+      "symbol": "SHIB",
+      "image": "https://coin-images.coingecko.com/coins/images/11939/large/shiba.png?1696511800",
+      "price": 0.00000327,
+      "volume_24h": 42532915,
+      "market_cap": 1927679109,
+      "price_change_24h_pct": -0.32501
+    },
+    {
+      "id": "lil-shrub",
+      "name": "Lil' Shrub",
+      "symbol": "SHRUB",
+      "image": "https://coin-images.coingecko.com/coins/images/102176568/large/shrub_400x400.jpg?1788194367",
+      "price": 0.00312997,
+      "volume_24h": 35802724,
+      "market_cap": 3129970,
+      "price_change_24h_pct": 74174.62209
     },
     {
       "id": "dogwifcoin",
       "name": "dogwifhat",
       "symbol": "WIF",
       "image": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
-      "price": 0.122188,
-      "volume_24h": 31588526,
-      "market_cap": 122057070,
-      "price_change_24h_pct": -2.8152
+      "price": 0.121528,
+      "volume_24h": 30770141,
+      "market_cap": 121397809,
+      "price_change_24h_pct": -2.2336
     },
     {
       "id": "bonk",
       "name": "Bonk",
       "symbol": "BONK",
       "image": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
-      "price": 0.00000193,
-      "volume_24h": 21342683,
-      "market_cap": 169616463,
-      "price_change_24h_pct": 1.14046
-    },
-    {
-      "id": "memecoin-2",
-      "name": "Memecoin",
-      "symbol": "MEME",
-      "image": "https://coin-images.coingecko.com/coins/images/32528/large/memecoin_%282%29.png?1698912168",
-      "price": 0.00037711,
-      "volume_24h": 14727532,
-      "market_cap": 24731097,
-      "price_change_24h_pct": -8.44752
-    },
-    {
-      "id": "mubarak",
-      "name": "Mubarak",
-      "symbol": "MUBARAK",
-      "image": "https://coin-images.coingecko.com/coins/images/54857/large/DKjv3dc6_400x400.jpg?1742107486",
-      "price": 0.02623303,
-      "volume_24h": 14231895,
-      "market_cap": 26233028,
-      "price_change_24h_pct": -1.78949
-    },
-    {
-      "id": "floki",
-      "name": "FLOKI",
-      "symbol": "FLOKI",
-      "image": "https://coin-images.coingecko.com/coins/images/16746/large/PNG_image.png?1696516318",
-      "price": 0.00001441,
-      "volume_24h": 13413332,
-      "market_cap": 138956193,
-      "price_change_24h_pct": -3.63766
-    },
-    {
-      "id": "bianrensheng",
-      "name": "币安人生 (BinanceLife)",
-      "symbol": "币安人生",
-      "image": "https://coin-images.coingecko.com/coins/images/69848/large/%E5%B8%81%E5%AE%89%E4%BA%BA%E7%94%9F.png?1759839225",
-      "price": 0.482141,
-      "volume_24h": 13149801,
-      "market_cap": 482141483,
-      "price_change_24h_pct": 1.97138
-    },
-    {
-      "id": "cat-wif-hood",
-      "name": "cat wif hood",
-      "symbol": "HOODCAT",
-      "image": "https://coin-images.coingecko.com/coins/images/102179368/large/1MCXCLxo_400x400.jpg?1791574602",
-      "price": 0.005062,
-      "volume_24h": 13096721,
-      "market_cap": 5062001,
-      "price_change_24h_pct": null
-    },
-    {
-      "id": "ape-and-pepe",
-      "name": "Ape and Pepe",
-      "symbol": "APEPE",
-      "image": "https://coin-images.coingecko.com/coins/images/39614/large/APEPE_200.png?1723142351",
-      "price": 0.00000146,
-      "volume_24h": 8811023,
-      "market_cap": 305733309,
-      "price_change_24h_pct": 2.23155
-    },
-    {
-      "id": "peanut-the-squirrel",
-      "name": "Peanut the Squirrel",
-      "symbol": "PNUT",
-      "image": "https://coin-images.coingecko.com/coins/images/51301/large/Peanut_the_Squirrel.png?1734941241",
-      "price": 0.02411541,
-      "volume_24h": 8267707,
-      "market_cap": 24111566,
-      "price_change_24h_pct": 1.78239
-    },
-    {
-      "id": "useless-3",
-      "name": "Useless Coin",
-      "symbol": "USELESS",
-      "image": "https://coin-images.coingecko.com/coins/images/55684/large/coingeckoupdate.png?1755203747",
-      "price": 0.079557,
-      "volume_24h": 8174321,
-      "market_cap": 79552287,
-      "price_change_24h_pct": 1.26241
-    },
-    {
-      "id": "fartcoin",
-      "name": "Fartcoin",
-      "symbol": "FARTCOIN",
-      "image": "https://coin-images.coingecko.com/coins/images/50891/large/fart.jpg?1729503972",
-      "price": 0.060512,
-      "volume_24h": 7886005,
-      "market_cap": 60506763,
-      "price_change_24h_pct": -0.7658
-    },
-    {
-      "id": "book-of-meme",
-      "name": "BOOK OF MEME",
-      "symbol": "BOME",
-      "image": "https://coin-images.coingecko.com/coins/images/36071/large/bome.png?1710407255",
-      "price": 0.00041836,
-      "volume_24h": 7507990,
-      "market_cap": 28866396,
-      "price_change_24h_pct": -1.16256
+      "price": 0.0000019,
+      "volume_24h": 16523076,
+      "market_cap": 167432880,
+      "price_change_24h_pct": -1.5959
     },
     {
       "id": "act-i-the-ai-prophecy",
       "name": "Act I The AI Prophecy",
       "symbol": "ACT",
       "image": "https://coin-images.coingecko.com/coins/images/50984/large/ai_prophecy.jpg?1729653897",
-      "price": 0.01005006,
-      "volume_24h": 7369354,
-      "market_cap": 9529702,
-      "price_change_24h_pct": 1.12697
+      "price": 0.01168492,
+      "volume_24h": 12621338,
+      "market_cap": 11079906,
+      "price_change_24h_pct": 19.73644
+    },
+    {
+      "id": "memecoin-2",
+      "name": "Memecoin",
+      "symbol": "MEME",
+      "image": "https://coin-images.coingecko.com/coins/images/32528/large/memecoin_%282%29.png?1698912168",
+      "price": 0.00037752,
+      "volume_24h": 11790429,
+      "market_cap": 24757811,
+      "price_change_24h_pct": -2.74986
+    },
+    {
+      "id": "marscoin-4",
+      "name": "MarsCoin",
+      "symbol": "MARSCOIN",
+      "image": "https://coin-images.coingecko.com/coins/images/102175246/large/1000299474.png?1785934648",
+      "price": 0.03648327,
+      "volume_24h": 11262823,
+      "market_cap": 36483266,
+      "price_change_24h_pct": 11.86544
+    },
+    {
+      "id": "ahatoken",
+      "name": "AhaToken",
+      "symbol": "AHT",
+      "image": "https://coin-images.coingecko.com/coins/images/12158/large/2022_ahatoken.jpg?1696511997",
+      "price": 0.00081847,
+      "volume_24h": 10054576,
+      "market_cap": 5965527,
+      "price_change_24h_pct": 10.88063
+    },
+    {
+      "id": "floki",
+      "name": "FLOKI",
+      "symbol": "FLOKI",
+      "image": "https://coin-images.coingecko.com/coins/images/16746/large/PNG_image.png?1696516318",
+      "price": 0.00001415,
+      "volume_24h": 8638449,
+      "market_cap": 136403385,
+      "price_change_24h_pct": -2.19213
+    },
+    {
+      "id": "book-of-meme",
+      "name": "BOOK OF MEME",
+      "symbol": "BOME",
+      "image": "https://coin-images.coingecko.com/coins/images/36071/large/bome.png?1710407255",
+      "price": 0.00041975,
+      "volume_24h": 8567567,
+      "market_cap": 28962529,
+      "price_change_24h_pct": -0.55267
+    },
+    {
+      "id": "ape-and-pepe",
+      "name": "Ape and Pepe",
+      "symbol": "APEPE",
+      "image": "https://coin-images.coingecko.com/coins/images/39614/large/APEPE_200.png?1723142351",
+      "price": 0.0000015,
+      "volume_24h": 8542252,
+      "market_cap": 315447490,
+      "price_change_24h_pct": 5.17671
+    },
+    {
+      "id": "fartcoin",
+      "name": "Fartcoin",
+      "symbol": "FARTCOIN",
+      "image": "https://coin-images.coingecko.com/coins/images/50891/large/fart.jpg?1729503972",
+      "price": 0.059315,
+      "volume_24h": 8520290,
+      "market_cap": 59310067,
+      "price_change_24h_pct": -4.48489
+    },
+    {
+      "id": "peanut-the-squirrel",
+      "name": "Peanut the Squirrel",
+      "symbol": "PNUT",
+      "image": "https://coin-images.coingecko.com/coins/images/51301/large/Peanut_the_Squirrel.png?1734941241",
+      "price": 0.02387657,
+      "volume_24h": 8010810,
+      "market_cap": 23872765,
+      "price_change_24h_pct": 0.34515
+    },
+    {
+      "id": "useless-3",
+      "name": "Useless Coin",
+      "symbol": "USELESS",
+      "image": "https://coin-images.coingecko.com/coins/images/55684/large/coingeckoupdate.png?1755203747",
+      "price": 0.080567,
+      "volume_24h": 6795176,
+      "market_cap": 80562219,
+      "price_change_24h_pct": 2.78489
+    },
+    {
+      "id": "niu-lai",
+      "name": "牛来 (Niu Lai)",
+      "symbol": "牛来",
+      "image": "https://coin-images.coingecko.com/coins/images/102175567/large/niulai.webp?1786873800",
+      "price": 0.03300896,
+      "volume_24h": 6486598,
+      "market_cap": 33008963,
+      "price_change_24h_pct": 2.50516
+    },
+    {
+      "id": "vine",
+      "name": "Vine",
+      "symbol": "VINE",
+      "image": "https://coin-images.coingecko.com/coins/images/53859/large/vine.jpg?1737613523",
+      "price": 0.00660657,
+      "volume_24h": 6471174,
+      "market_cap": 6606266,
+      "price_change_24h_pct": -3.75539
     },
     {
       "id": "ordinals",
@@ -189,319 +209,299 @@
       "symbol": "ORDI",
       "image": "https://coin-images.coingecko.com/coins/images/30162/large/ordi.png?1696529082",
       "price": 2.23,
-      "volume_24h": 7105417,
-      "market_cap": 46888386,
-      "price_change_24h_pct": -1.66796
-    },
-    {
-      "id": "ava-ai",
-      "name": "Ava AI",
-      "symbol": "AVA",
-      "image": "https://coin-images.coingecko.com/coins/images/51935/large/7VZQ0qhB_400x400_%282%29.jpg?1732206907",
-      "price": 0.00821412,
-      "volume_24h": 6931491,
-      "market_cap": 8207469,
-      "price_change_24h_pct": -3.41949
+      "volume_24h": 5975646,
+      "market_cap": 46934864,
+      "price_change_24h_pct": -0.77738
     },
     {
       "id": "mowcat",
       "name": "MowCat",
       "symbol": "MOW",
       "image": "https://coin-images.coingecko.com/coins/images/102175295/large/logo.jpg?1786074528",
-      "price": 0.267288,
-      "volume_24h": 6666452,
+      "price": 0.268137,
+      "volume_24h": 5813963,
       "market_cap": 0,
-      "price_change_24h_pct": -2.03403
+      "price_change_24h_pct": -2.97071
     },
     {
-      "id": "cash-cat",
-      "name": "Cash Cat",
-      "symbol": "CASHCAT",
-      "image": "https://coin-images.coingecko.com/coins/images/102174280/large/cashcat-logo.jpg?1782922765",
-      "price": 0.050148,
-      "volume_24h": 6379635,
-      "market_cap": 49514762,
-      "price_change_24h_pct": -0.44191
-    },
-    {
-      "id": "marscoin-4",
-      "name": "MarsCoin",
-      "symbol": "MARSCOIN",
-      "image": "https://coin-images.coingecko.com/coins/images/102175246/large/1000299474.png?1785934648",
-      "price": 0.03368092,
-      "volume_24h": 5634784,
-      "market_cap": 33680924,
-      "price_change_24h_pct": 2.93053
-    },
-    {
-      "id": "moo-deng",
-      "name": "Moo Deng",
-      "symbol": "MOODENG",
-      "image": "https://coin-images.coingecko.com/coins/images/50264/large/MOODENG.jpg?1726726975",
-      "price": 0.02654399,
-      "volume_24h": 5564873,
-      "market_cap": 26276859,
-      "price_change_24h_pct": -0.55648
+      "id": "mubarak",
+      "name": "Mubarak",
+      "symbol": "MUBARAK",
+      "image": "https://coin-images.coingecko.com/coins/images/54857/large/DKjv3dc6_400x400.jpg?1742107486",
+      "price": 0.02390027,
+      "volume_24h": 5700922,
+      "market_cap": 23900265,
+      "price_change_24h_pct": -12.37353
     },
     {
       "id": "constitutiondao",
       "name": "ConstitutionDAO",
       "symbol": "PEOPLE",
       "image": "https://coin-images.coingecko.com/coins/images/20612/large/GN_UVm3d_400x400.jpg?1696520017",
-      "price": 0.00399836,
-      "volume_24h": 5512271,
-      "market_cap": 20257635,
-      "price_change_24h_pct": -0.80186
-    },
-    {
-      "id": "lil-shrub",
-      "name": "Lil' Shrub",
-      "symbol": "SHRUB",
-      "image": "https://coin-images.coingecko.com/coins/images/102176568/large/shrub_400x400.jpg?1788194367",
-      "price": 0.0009248,
-      "volume_24h": 5140964,
-      "market_cap": 924804,
-      "price_change_24h_pct": null
+      "price": 0.00402329,
+      "volume_24h": 5565059,
+      "market_cap": 20383950,
+      "price_change_24h_pct": 0.87216
     },
     {
       "id": "zerebro",
       "name": "Zerebro",
       "symbol": "ZEREBRO",
       "image": "https://coin-images.coingecko.com/coins/images/51289/large/zerebro_2.png?1730588883",
-      "price": 0.02304034,
-      "volume_24h": 5017093,
-      "market_cap": 23039078,
-      "price_change_24h_pct": -5.12607
+      "price": 0.02302909,
+      "volume_24h": 5201563,
+      "market_cap": 23027835,
+      "price_change_24h_pct": -0.98298
     },
     {
-      "id": "niu-lai",
-      "name": "牛来 (Niu Lai)",
-      "symbol": "牛来",
-      "image": "https://coin-images.coingecko.com/coins/images/102175567/large/niulai.webp?1786873800",
-      "price": 0.03241553,
-      "volume_24h": 4935147,
-      "market_cap": 32415533,
-      "price_change_24h_pct": -6.65812
-    },
-    {
-      "id": "a-meme-coin",
-      "name": "A Meme Coin",
-      "symbol": "AMC",
-      "image": "https://coin-images.coingecko.com/coins/images/102176700/large/amc.jpg?1788511294",
-      "price": 0.00617532,
-      "volume_24h": 4897691,
-      "market_cap": 6175319,
-      "price_change_24h_pct": -43.46407
-    },
-    {
-      "id": "vine",
-      "name": "Vine",
-      "symbol": "VINE",
-      "image": "https://coin-images.coingecko.com/coins/images/53859/large/vine.jpg?1737613523",
-      "price": 0.00658391,
-      "volume_24h": 4781793,
-      "market_cap": 6583606,
-      "price_change_24h_pct": -7.05357
-    },
-    {
-      "id": "melania-meme",
-      "name": "Melania Meme",
-      "symbol": "MELANIA",
-      "image": "https://coin-images.coingecko.com/coins/images/53775/large/melania-meme.png?1737329885",
-      "price": 0.04267855,
-      "volume_24h": 4665995,
-      "market_cap": 42678335,
-      "price_change_24h_pct": 2.18406
-    },
-    {
-      "id": "mog-coin",
-      "name": "Mog Coin",
-      "symbol": "MOG",
-      "image": "https://coin-images.coingecko.com/coins/images/31059/large/MOG_LOGO_200x200.png?1696529893",
-      "price": 6.7402e-8,
-      "volume_24h": 4610522,
-      "market_cap": 26324718,
-      "price_change_24h_pct": -1.53178
-    },
-    {
-      "id": "turbo",
-      "name": "Turbo",
-      "symbol": "TURBO",
-      "image": "https://coin-images.coingecko.com/coins/images/30117/large/TurboMark-QL_200.png?1708079597",
-      "price": 0.00050498,
-      "volume_24h": 4590040,
-      "market_cap": 34843925,
-      "price_change_24h_pct": 0.60613
-    },
-    {
-      "id": "build-on",
-      "name": "BUILDon",
-      "symbol": "B",
-      "image": "https://coin-images.coingecko.com/coins/images/55974/large/T7asvmCb_400x400.jpg?1747902862",
-      "price": 0.089227,
-      "volume_24h": 4325137,
-      "market_cap": 89227392,
-      "price_change_24h_pct": 4.99802
-    },
-    {
-      "id": "chill-guy",
-      "name": "Just a chill guy",
-      "symbol": "CHILLGUY",
-      "image": "https://coin-images.coingecko.com/coins/images/51746/large/Scherm%C2%ADafbeelding_2024-11-15_om_20.57.58.png?1731926037",
-      "price": 0.00737282,
-      "volume_24h": 4241512,
-      "market_cap": 7372337,
-      "price_change_24h_pct": 11.56289
-    },
-    {
-      "id": "popcat",
-      "name": "Popcat",
-      "symbol": "POPCAT",
-      "image": "https://coin-images.coingecko.com/coins/images/33760/large/image.jpg?1702964227",
-      "price": 0.02369402,
-      "volume_24h": 4087913,
-      "market_cap": 23219635,
-      "price_change_24h_pct": -0.33159
-    },
-    {
-      "id": "spx6900",
-      "name": "SPX6900",
-      "symbol": "SPX",
-      "image": "https://coin-images.coingecko.com/coins/images/31401/large/centeredcoin_%281%29.png?1737048493",
-      "price": 0.25175,
-      "volume_24h": 3415736,
-      "market_cap": 234376176,
-      "price_change_24h_pct": -2.67072
-    },
-    {
-      "id": "griffain",
-      "name": "GRIFFAIN",
-      "symbol": "GRIFFAIN",
-      "image": "https://coin-images.coingecko.com/coins/images/52547/large/aAp7HijF4Uf1SkZO3FsVMyrbBc5kux_0vIlI7Amxiu7ygza2T_Swtp8bA2KoL_yU0YWw7c52LG9wflD7b5KMZ6GNJgDtgQfmMKy75SBQ5ldIHl6qffC9SNWqKyvqKQJ5sWZgJnXztPPsuJD_IVTTdPlabPlxxuNq7OAxQcjCbRxnge3tim3QyyIrc5vTOzWR93BoZVf0pd7EzwziVlhzov.jpg?1733590142",
-      "price": 0.00859177,
-      "volume_24h": 3321370,
-      "market_cap": 8590442,
-      "price_change_24h_pct": 7.0302
-    },
-    {
-      "id": "neiro-3",
-      "name": "Neiro",
-      "symbol": "NEIRO",
-      "image": "https://coin-images.coingecko.com/coins/images/39488/large/neiro.jpg?1731449567",
-      "price": 0.00003988,
-      "volume_24h": 3190292,
-      "market_cap": 16776117,
-      "price_change_24h_pct": -1.72108
-    },
-    {
-      "id": "aixbt",
-      "name": "aixbt",
-      "symbol": "AIXBT",
-      "image": "https://coin-images.coingecko.com/coins/images/51784/large/3.png?1731981138",
-      "price": 0.01068759,
-      "volume_24h": 3121065,
-      "market_cap": 10687590,
-      "price_change_24h_pct": 3.9155
-    },
-    {
-      "id": "banana-for-scale-2",
-      "name": "Banana For Scale",
-      "symbol": "BANANAS31",
-      "image": "https://coin-images.coingecko.com/coins/images/52230/large/Banana_token_image.png?1732801941",
-      "price": 0.00425914,
-      "volume_24h": 2979523,
-      "market_cap": 42591433,
-      "price_change_24h_pct": 1.55047
-    },
-    {
-      "id": "anime",
-      "name": "Animecoin",
-      "symbol": "ANIME",
-      "image": "https://coin-images.coingecko.com/coins/images/53575/large/anime.jpg?1736748703",
-      "price": 0.00194822,
-      "volume_24h": 2933176,
-      "market_cap": 10790425,
-      "price_change_24h_pct": -0.96871
-    },
-    {
-      "id": "notcoin",
-      "name": "Notcoin",
-      "symbol": "NOT",
-      "image": "https://coin-images.coingecko.com/coins/images/33453/large/rFmThDiD_400x400.jpg?1701876350",
-      "price": 0.00023354,
-      "volume_24h": 2843289,
-      "market_cap": 23220581,
-      "price_change_24h_pct": -0.23602
-    },
-    {
-      "id": "claudia-2",
-      "name": "Claudia",
-      "symbol": "CLAUDIA",
-      "image": "https://coin-images.coingecko.com/coins/images/102179377/large/claudia.png?1795766808",
-      "price": 0.01214697,
-      "volume_24h": 2797447,
-      "market_cap": 11493598,
-      "price_change_24h_pct": 16.16631
-    },
-    {
-      "id": "czs-dog",
-      "name": "CZ's Dog",
-      "symbol": "BROCCOLI",
-      "image": "https://coin-images.coingecko.com/coins/images/54400/large/broccoli.jpg?1739504145",
-      "price": 0.01088382,
-      "volume_24h": 2769030,
-      "market_cap": 10513415,
-      "price_change_24h_pct": -1.08762
-    },
-    {
-      "id": "memecore",
-      "name": "MemeCore",
-      "symbol": "M",
-      "image": "https://coin-images.coingecko.com/coins/images/53247/large/square-bg-transparent.png?1752637478",
-      "price": 0.611917,
-      "volume_24h": 2759595,
-      "market_cap": 1411340633,
-      "price_change_24h_pct": 22.38425
-    },
-    {
-      "id": "based-brett",
-      "name": "Brett",
-      "symbol": "BRETT",
-      "image": "https://coin-images.coingecko.com/coins/images/35529/large/1000050750.png?1709031995",
-      "price": 0.00293743,
-      "volume_24h": 2739766,
-      "market_cap": 29108614,
-      "price_change_24h_pct": 0.2932
-    },
-    {
-      "id": "moonbirds",
-      "name": "Moonbirds",
-      "symbol": "BIRB",
-      "image": "https://coin-images.coingecko.com/coins/images/69732/large/birb-logo.jpg?1759413928",
-      "price": 0.057521,
-      "volume_24h": 2678125,
-      "market_cap": 16393441,
-      "price_change_24h_pct": 0.91496
+      "id": "ava-ai",
+      "name": "Ava AI",
+      "symbol": "AVA",
+      "image": "https://coin-images.coingecko.com/coins/images/51935/large/7VZQ0qhB_400x400_%282%29.jpg?1732206907",
+      "price": 0.00789062,
+      "volume_24h": 4858404,
+      "market_cap": 7884226,
+      "price_change_24h_pct": 2.36772
     },
     {
       "id": "comedian",
       "name": "Comedian",
       "symbol": "BAN",
       "image": "https://coin-images.coingecko.com/coins/images/51100/large/ban.jpg?1730085215",
-      "price": 0.03765839,
-      "volume_24h": 2559723,
-      "market_cap": 37656956,
-      "price_change_24h_pct": -1.57597
+      "price": 0.04373912,
+      "volume_24h": 4817652,
+      "market_cap": 43734219,
+      "price_change_24h_pct": 20.33818
+    },
+    {
+      "id": "bianrensheng",
+      "name": "币安人生 (BinanceLife)",
+      "symbol": "币安人生",
+      "image": "https://coin-images.coingecko.com/coins/images/69848/large/%E5%B8%81%E5%AE%89%E4%BA%BA%E7%94%9F.png?1759839225",
+      "price": 0.470228,
+      "volume_24h": 4685531,
+      "market_cap": 470227674,
+      "price_change_24h_pct": -1.65249
+    },
+    {
+      "id": "melania-meme",
+      "name": "Melania Meme",
+      "symbol": "MELANIA",
+      "image": "https://coin-images.coingecko.com/coins/images/53775/large/melania-meme.png?1737329885",
+      "price": 0.04408427,
+      "volume_24h": 4501276,
+      "market_cap": 44084046,
+      "price_change_24h_pct": 3.88385
+    },
+    {
+      "id": "cash-cat",
+      "name": "Cash Cat",
+      "symbol": "CASHCAT",
+      "image": "https://coin-images.coingecko.com/coins/images/102174280/large/cashcat-logo.jpg?1782922765",
+      "price": 0.0461557,
+      "volume_24h": 4373290,
+      "market_cap": 45572438,
+      "price_change_24h_pct": -7.83518
+    },
+    {
+      "id": "moolah",
+      "name": "Moolah",
+      "symbol": "MOOLAH",
+      "image": "https://coin-images.coingecko.com/coins/images/66397/large/cg.png?1749287766",
+      "price": 0.04571427,
+      "volume_24h": 4334780,
+      "market_cap": 45714266,
+      "price_change_24h_pct": -1.27624
+    },
+    {
+      "id": "mog-coin",
+      "name": "Mog Coin",
+      "symbol": "MOG",
+      "image": "https://coin-images.coingecko.com/coins/images/31059/large/MOG_LOGO_200x200.png?1696529893",
+      "price": 6.6598e-8,
+      "volume_24h": 4110435,
+      "market_cap": 26010803,
+      "price_change_24h_pct": -1.20281
+    },
+    {
+      "id": "popcat",
+      "name": "Popcat",
+      "symbol": "POPCAT",
+      "image": "https://coin-images.coingecko.com/coins/images/33760/large/image.jpg?1702964227",
+      "price": 0.02376917,
+      "volume_24h": 4102471,
+      "market_cap": 23293282,
+      "price_change_24h_pct": -0.44113
+    },
+    {
+      "id": "moo-deng",
+      "name": "Moo Deng",
+      "symbol": "MOODENG",
+      "image": "https://coin-images.coingecko.com/coins/images/50264/large/MOODENG.jpg?1726726975",
+      "price": 0.02640484,
+      "volume_24h": 3951003,
+      "market_cap": 26139102,
+      "price_change_24h_pct": -1.52698
+    },
+    {
+      "id": "turbo",
+      "name": "Turbo",
+      "symbol": "TURBO",
+      "image": "https://coin-images.coingecko.com/coins/images/30117/large/TurboMark-QL_200.png?1708079597",
+      "price": 0.00049858,
+      "volume_24h": 3931357,
+      "market_cap": 34402318,
+      "price_change_24h_pct": -0.46252
+    },
+    {
+      "id": "build-on",
+      "name": "BUILDon",
+      "symbol": "B",
+      "image": "https://coin-images.coingecko.com/coins/images/55974/large/T7asvmCb_400x400.jpg?1747902862",
+      "price": 0.088511,
+      "volume_24h": 3887053,
+      "market_cap": 88510806,
+      "price_change_24h_pct": 3.85586
+    },
+    {
+      "id": "chill-guy",
+      "name": "Just a chill guy",
+      "symbol": "CHILLGUY",
+      "image": "https://coin-images.coingecko.com/coins/images/51746/large/Scherm%C2%ADafbeelding_2024-11-15_om_20.57.58.png?1731926037",
+      "price": 0.00714023,
+      "volume_24h": 3813125,
+      "market_cap": 7139761,
+      "price_change_24h_pct": 6.59549
+    },
+    {
+      "id": "claudia-2",
+      "name": "Claudia",
+      "symbol": "CLAUDIA",
+      "image": "https://coin-images.coingecko.com/coins/images/102179377/large/claudia.png?1795766808",
+      "price": 0.01275092,
+      "volume_24h": 3699971,
+      "market_cap": 12065068,
+      "price_change_24h_pct": 17.48237
+    },
+    {
+      "id": "aixbt",
+      "name": "aixbt",
+      "symbol": "AIXBT",
+      "image": "https://coin-images.coingecko.com/coins/images/51784/large/3.png?1731981138",
+      "price": 0.01032033,
+      "volume_24h": 3355529,
+      "market_cap": 10320335,
+      "price_change_24h_pct": 0.86122
+    },
+    {
+      "id": "spx6900",
+      "name": "SPX6900",
+      "symbol": "SPX",
+      "image": "https://coin-images.coingecko.com/coins/images/31401/large/centeredcoin_%281%29.png?1737048493",
+      "price": 0.254977,
+      "volume_24h": 3336986,
+      "market_cap": 237380204,
+      "price_change_24h_pct": -0.40626
+    },
+    {
+      "id": "griffain",
+      "name": "GRIFFAIN",
+      "symbol": "GRIFFAIN",
+      "image": "https://coin-images.coingecko.com/coins/images/52547/large/aAp7HijF4Uf1SkZO3FsVMyrbBc5kux_0vIlI7Amxiu7ygza2T_Swtp8bA2KoL_yU0YWw7c52LG9wflD7b5KMZ6GNJgDtgQfmMKy75SBQ5ldIHl6qffC9SNWqKyvqKQJ5sWZgJnXztPPsuJD_IVTTdPlabPlxxuNq7OAxQcjCbRxnge3tim3QyyIrc5vTOzWR93BoZVf0pd7EzwziVlhzov.jpg?1733590142",
+      "price": 0.00844893,
+      "volume_24h": 3110105,
+      "market_cap": 8447618,
+      "price_change_24h_pct": -1.71569
+    },
+    {
+      "id": "anime",
+      "name": "Animecoin",
+      "symbol": "ANIME",
+      "image": "https://coin-images.coingecko.com/coins/images/53575/large/anime.jpg?1736748703",
+      "price": 0.00202919,
+      "volume_24h": 3037874,
+      "market_cap": 11238880,
+      "price_change_24h_pct": 3.83398
+    },
+    {
+      "id": "neiro-3",
+      "name": "Neiro",
+      "symbol": "NEIRO",
+      "image": "https://coin-images.coingecko.com/coins/images/39488/large/neiro.jpg?1731449567",
+      "price": 0.0000398,
+      "volume_24h": 2563216,
+      "market_cap": 16743778,
+      "price_change_24h_pct": -1.30608
     },
     {
       "id": "giggle-fund",
       "name": "Giggle Fund",
       "symbol": "GIGGLE",
       "image": "https://coin-images.coingecko.com/coins/images/69414/large/giggle-fund.jpg?1758541887",
-      "price": 15.94,
-      "volume_24h": 2517037,
-      "market_cap": 15936500,
-      "price_change_24h_pct": -1.97013
+      "price": 15.88,
+      "volume_24h": 2555575,
+      "market_cap": 15884116,
+      "price_change_24h_pct": -1.01834
+    },
+    {
+      "id": "noice",
+      "name": "noice",
+      "symbol": "NOICE",
+      "image": "https://coin-images.coingecko.com/coins/images/55981/large/tCtKSYL3_400x400.jpg?1747925133",
+      "price": 0.00001296,
+      "volume_24h": 2489127,
+      "market_cap": 1193898,
+      "price_change_24h_pct": 333.14175
+    },
+    {
+      "id": "notcoin",
+      "name": "Notcoin",
+      "symbol": "NOT",
+      "image": "https://coin-images.coingecko.com/coins/images/33453/large/rFmThDiD_400x400.jpg?1701876350",
+      "price": 0.00023545,
+      "volume_24h": 2448654,
+      "market_cap": 23410226,
+      "price_change_24h_pct": 0.16728
+    },
+    {
+      "id": "czs-dog",
+      "name": "CZ's Dog",
+      "symbol": "BROCCOLI",
+      "image": "https://coin-images.coingecko.com/coins/images/54400/large/broccoli.jpg?1739504145",
+      "price": 0.01091935,
+      "volume_24h": 2444211,
+      "market_cap": 10547737,
+      "price_change_24h_pct": 1.98759
+    },
+    {
+      "id": "1000chems",
+      "name": "1000CHEMS",
+      "symbol": "1000CHEEMS",
+      "image": "https://coin-images.coingecko.com/coins/images/52984/large/1000chems.jpg?1734917735",
+      "price": 0.0003877,
+      "volume_24h": 2277314,
+      "market_cap": 0,
+      "price_change_24h_pct": 12.44802
+    },
+    {
+      "id": "banana-for-scale-2",
+      "name": "Banana For Scale",
+      "symbol": "BANANAS31",
+      "image": "https://coin-images.coingecko.com/coins/images/52230/large/Banana_token_image.png?1732801941",
+      "price": 0.00437574,
+      "volume_24h": 2260239,
+      "market_cap": 43757374,
+      "price_change_24h_pct": 5.53497
+    },
+    {
+      "id": "kekius-maximus",
+      "name": "Kekius Maximus",
+      "symbol": "KEKIUS",
+      "image": "https://coin-images.coingecko.com/coins/images/52791/large/Untitled_design.png?1734292733",
+      "price": 0.00361462,
+      "volume_24h": 2200335,
+      "market_cap": 3614620,
+      "price_change_24h_pct": -1.66356
     }
   ]
 }
